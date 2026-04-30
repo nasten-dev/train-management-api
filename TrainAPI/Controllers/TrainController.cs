@@ -2,6 +2,8 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Data.SqlClient;
 using System.Data;
+using System.Diagnostics;
+using System.Text.Json;
 using TrainAPI.Models;
 
 [ApiController]
@@ -30,20 +32,19 @@ public class TrainsController : ControllerBase
     }
 
     [HttpPost]
-    public async Task<IActionResult> Create([FromBody] TrainSchedule model)
+    public async Task<IActionResult> Create(TrainSchedule model)
     {
         using var conn = new SqlConnection(_config.GetConnectionString("DefaultConnection"));
 
-        var parameters = new
-        {
-            TrainNo = model.TrainNo,
-            Date = model.Date,
-            Time = model.Time,
-            Gate = model.Gate,
-            From = model.FromLocation,
-            To = model.ToLocation,
-            Remark = model.Remark
-        };
+        var parameters = new DynamicParameters();
+
+        parameters.Add("TrainNo", model.TrainNo, DbType.String);
+        parameters.Add("Date", model.Date.Date, DbType.Date); 
+        parameters.Add("Time", model.Time, DbType.Time);
+        parameters.Add("Gate", model.Gate, DbType.String);
+        parameters.Add("From", model.FromLocation, DbType.String);
+        parameters.Add("To", model.ToLocation, DbType.String);
+        parameters.Add("Remark", model.Remark, DbType.String);
 
         await conn.ExecuteAsync(
             "sp_InsertTrain",
