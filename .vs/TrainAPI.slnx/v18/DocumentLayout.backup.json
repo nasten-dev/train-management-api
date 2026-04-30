@@ -12,10 +12,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{FA5BED38-D861-4487-A6CD-043060B86012}|TrainAPI\\TrainAPI.csproj|c:\\users\\nasten\\onedrive\\na anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\personal\\applications\\[exam] pg .net\\trainmanagement.api\\trainapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{FA5BED38-D861-4487-A6CD-043060B86012}|TrainAPI\\TrainAPI.csproj|solutionrelative:trainapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FA5BED38-D861-4487-A6CD-043060B86012}|TrainAPI\\TrainAPI.csproj|c:\\users\\nasten\\onedrive\\na anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\personal\\applications\\[exam] pg .net\\trainmanagement.api\\trainapi\\models\\trainschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FA5BED38-D861-4487-A6CD-043060B86012}|TrainAPI\\TrainAPI.csproj|solutionrelative:trainapi\\models\\trainschedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -59,22 +55,10 @@
               "RelativeDocumentMoniker": "TrainAPI\\Controllers\\TrainController.cs",
               "ToolTip": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\Controllers\\TrainController.cs",
               "RelativeToolTip": "TrainAPI\\Controllers\\TrainController.cs",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAqwGQAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAqwFUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-30T11:23:57.303Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "TrainSchedule.cs",
-              "DocumentMoniker": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\Models\\TrainSchedule.cs",
-              "RelativeDocumentMoniker": "TrainAPI\\Models\\TrainSchedule.cs",
-              "ToolTip": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\Models\\TrainSchedule.cs",
-              "RelativeToolTip": "TrainAPI\\Models\\TrainSchedule.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-30T11:22:18.082Z"
             }
           ]
         }
