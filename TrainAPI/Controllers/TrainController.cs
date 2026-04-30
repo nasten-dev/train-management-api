@@ -1,0 +1,102 @@
+﻿using Dapper;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using TrainAPI.Models;
+
+[ApiController]
+[Route("api/[controller]")]
+public class TrainsController : ControllerBase
+{
+    private readonly IConfiguration _config;
+
+    public TrainsController(IConfiguration config)
+    {
+        _config = config;
+    }
+
+    [HttpGet]
+    public async Task<IActionResult> Get(string? trainNo, string? from, string? to)
+    {
+        using var conn = new SqlConnection(_config.GetConnectionString("DefaultConnection"));
+
+        var result = await conn.QueryAsync<TrainSchedule>(
+            "sp_GetTrains",
+            new { TrainNo = trainNo, From = from, To = to },
+            commandType: CommandType.StoredProcedure
+        );
+
+        return Ok(result);
+    }
+
+    [HttpPost]
+    public async Task<IActionResult> Create([FromBody] TrainSchedule model)
+    {
+        using var conn = new SqlConnection(_config.GetConnectionString("DefaultConnection"));
+
+        var parameters = new
+        {
+            TrainNo = model.TrainNo,
+            Date = model.Date,
+            Time = model.Time,
+            Gate = model.Gate,
+            From = model.FromLocation,
+            To = model.ToLocation,
+            Remark = model.Remark
+        };
+
+        await conn.ExecuteAsync(
+            "sp_InsertTrain",
+            parameters,
+            commandType: CommandType.StoredProcedure
+        );
+
+        return Ok(new { message = "Insert success" });
+    }
+
+    [HttpPut("{id}")]
+    public async Task<IActionResult> Update(int id, [FromBody] TrainSchedule model)
+    {
+        using var conn = new SqlConnection(_config.GetConnectionString("DefaultConnection"));
+
+        var parameters = new
+        {
+            Id = id,
+            TrainNo = model.TrainNo,
+            Date = model.Date,
+            Time = model.Time,
+            Gate = model.Gate,
+            From = model.FromLocation,
+            To = model.ToLocation,
+            Remark = model.Remark
+        };
+
+        var rowsAffected = await conn.ExecuteAsync(
+            "sp_UpdateTrain",
+            parameters,
+            commandType: CommandType.StoredProcedure
+        );
+
+        if (rowsAffected == 0)
+            return NotFound(new { message = "Data not found" });
+
+        return Ok(new { message = "Update success" });
+    }
+
+    [HttpDelete("{id}")]
+    public async Task<IActionResult> Delete(int id)
+    {
+        using var conn = new SqlConnection(_config.GetConnectionString("DefaultConnection"));
+
+        var rowsAffected = await conn.ExecuteAsync(
+            "sp_DeleteTrain",
+            new { Id = id },
+            commandType: CommandType.StoredProcedure
+        );
+
+        if (rowsAffected == 0)
+            return NotFound(new { message = "Data not found" });
+
+        return Ok(new { message = "Delete success" });
+    }
+}
