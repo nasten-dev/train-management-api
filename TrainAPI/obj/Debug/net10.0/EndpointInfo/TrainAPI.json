@@ -136,6 +136,12 @@
   "components": {
     "schemas": {
       "TrainSchedule": {
+        "required": [
+          "fromLocation",
+          "gate",
+          "toLocation",
+          "trainNo"
+        ],
         "type": "object",
         "properties": {
           "id": {

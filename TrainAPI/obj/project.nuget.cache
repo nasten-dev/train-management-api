@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "QeL+7llM+Ro=",
+  "dgSpecHash": "pK4J6o+Ynys=",
   "success": true,
-  "projectFilePath": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainAPI\\TrainAPI\\TrainAPI.csproj",
+  "projectFilePath": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\TrainAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\NASTEN\\.nuget\\packages\\dapper\\2.1.72\\dapper.2.1.72.nupkg.sha512",
     "C:\\Users\\NASTEN\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",

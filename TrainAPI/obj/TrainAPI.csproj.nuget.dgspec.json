@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainAPI\\TrainAPI\\TrainAPI.csproj": {}
+    "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\TrainAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainAPI\\TrainAPI\\TrainAPI.csproj": {
+    "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\TrainAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainAPI\\TrainAPI\\TrainAPI.csproj",
+        "projectUniqueName": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\TrainAPI.csproj",
         "projectName": "TrainAPI",
-        "projectPath": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainAPI\\TrainAPI\\TrainAPI.csproj",
+        "projectPath": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\TrainAPI.csproj",
         "packagesPath": "C:\\Users\\NASTEN\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainAPI\\TrainAPI\\obj\\",
+        "outputPath": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\เอกสาร\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
