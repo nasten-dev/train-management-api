@@ -43,6 +43,22 @@
   },
   {
     "ContainingType": "TrainsController",
+    "Method": "GetById",
+    "RelativePath": "api/Trains/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "TrainsController",
     "Method": "Update",
     "RelativePath": "api/Trains/{id}",
     "HttpMethod": "PUT",

@@ -31,6 +31,32 @@ public class TrainsController : ControllerBase
         return Ok(result);
     }
 
+    [HttpGet("{id}")]
+    public async Task<IActionResult> GetById(int id)
+    {
+        using var conn = new SqlConnection(_config.GetConnectionString("DefaultConnection"));
+
+        var result = await conn.QueryFirstOrDefaultAsync<TrainSchedule>(
+            @"SELECT 
+                Id,
+                TrainNo,
+                Date,
+                Time,
+                Gate,
+                FromLocation,
+                ToLocation,
+                Remark
+            FROM TrainSchedules
+            WHERE Id = @Id",
+            new { Id = id }
+        );
+
+        if (result == null)
+            return NotFound();
+
+        return Ok(result);
+    }
+
     [HttpPost]
     public async Task<IActionResult> Create(TrainSchedule model)
     {

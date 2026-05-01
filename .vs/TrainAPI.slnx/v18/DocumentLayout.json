@@ -1,12 +1,37 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FA5BED38-D861-4487-A6CD-043060B86012}|TrainAPI\\TrainAPI.csproj|c:\\users\\nasten\\onedrive\\na anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\personal\\applications\\[exam] pg .net\\trainmanagement.api\\trainapi\\controllers\\traincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FA5BED38-D861-4487-A6CD-043060B86012}|TrainAPI\\TrainAPI.csproj|solutionrelative:trainapi\\controllers\\traincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TrainController.cs",
+              "DocumentMoniker": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\Controllers\\TrainController.cs",
+              "RelativeDocumentMoniker": "TrainAPI\\Controllers\\TrainController.cs",
+              "ToolTip": "C:\\Users\\NASTEN\\OneDrive\\Na Anchana\\\u0E40\u0E2D\u0E01\u0E2A\u0E32\u0E23\\jobs\\Personal\\Applications\\[Exam] PG .NET\\TrainManagement.Api\\TrainAPI\\Controllers\\TrainController.cs",
+              "RelativeToolTip": "TrainAPI\\Controllers\\TrainController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-01T06:41:12.236Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

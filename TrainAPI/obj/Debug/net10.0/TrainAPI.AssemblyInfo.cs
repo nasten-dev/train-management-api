@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TrainAPI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2d2e55b554ca9447bdbf329f614d15399b2f09eb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+976f86fcaf755ce77c95d5cc2ec78ea99668f47e")]
 [assembly: System.Reflection.AssemblyProductAttribute("TrainAPI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TrainAPI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
